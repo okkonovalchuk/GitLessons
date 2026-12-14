@@ -1,1 +1,8 @@
+# Файли для ігнора
 token.js
+
+*log
+
+!important.log
+
+lastFiles.txt

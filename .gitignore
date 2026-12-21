@@ -1,0 +1,10 @@
+# Файли для ігнора
+token.js
+
+folder/
+
+*log
+
+!important.log
+
+lastFiles.txt
